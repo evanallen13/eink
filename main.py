@@ -12,9 +12,9 @@ image = Image.new('1', (epd.height, epd.width), 255)
 draw = ImageDraw.Draw(image)
 
 # 3. Draw text, lines, or shapes using Pillow
-font = ImageFont.load_default()
-draw.text((20, 20), 'Hello, e-Ink!', font=font, fill=0)
-draw.line([(0, 30), (image.width, 30)], fill=0, width=2)
+font = ImageFont.load_default(size=30)
+draw.text((120,40), 'Hello!!', font=font, fill=0)
+#draw.line([(0, 30), (image.width, 30)], fill=0, width=2)
 image = image.transpose(Image.Transpose.ROTATE_90)
 
 # 4. Push the buffer to the physical panel
